@@ -1,6 +1,3 @@
-﻿--[[
-	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
-]]
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
@@ -14,7 +11,7 @@ local target = nil
 
 local LOCK_KEY = Enum.KeyCode.E
 local TARGET_PART = "Head"
-local MAX_DISTANCE = 500
+local MAX_DISTANCE = 100
 
 local function GetTarget()
     local closest = nil
@@ -66,4 +63,5 @@ RunService.RenderStepped:Connect(function()
             target = nil
         end
     end
+
 end)
